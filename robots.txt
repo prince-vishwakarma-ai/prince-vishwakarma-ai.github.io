@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://rajeshjcc222-netizen.github.io/sitemap.xml
+Sitemap: https://prince-vishwakarma-ai.github.io/sitemap.xml
